@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+*_兼容版.pptx
+*_图片版.pptx
+*_兼容版.pdf
+~$*
